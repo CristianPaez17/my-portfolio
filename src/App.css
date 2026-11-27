@@ -751,3 +751,53 @@ main {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* ===== Nuevas habilidades ===== */
+.redux {
+  color: #764abc;
+}
+
+.vite {
+  color: #a78bfa;
+}
+
+.axios {
+  color: #5a29e4;
+}
+
+/* ===== Diseño ===== */
+.photoshop {
+  color: #31a8ff;
+}
+
+.illustrator {
+  color: #ff9a00;
+}
+
+/* ===== Foto de perfil ===== */
+.foto-perfil {
+  display: block;
+  width: 140px;
+  height: 140px;
+  margin-bottom: 24px;
+  border: 3px solid var(--morado);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 20%;
+  box-shadow: 0 0 0 6px rgba(139, 92, 246, 0.15);
+}
+
+@media (max-width: 600px) {
+  .foto-perfil {
+    width: 110px;
+    height: 110px;
+  }
+}
+
+/* ===== Cursos ===== */
+.lista-cursos {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--texto-suave);
+  line-height: 1.8;
+}

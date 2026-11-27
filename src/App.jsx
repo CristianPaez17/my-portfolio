@@ -9,7 +9,15 @@ import {
   FaReact,
   FaGitAlt,
   FaGithub,
+  FaGraduationCap,
+  FaCertificate,
 } from "react-icons/fa";
+import { SiRedux, SiVite, SiAxios } from "react-icons/si";
+import {
+  TbBrandReactNative,
+  TbBrandAdobePhotoshop,
+  TbBrandAdobeIllustrator,
+} from "react-icons/tb";
 
 function App() {
   const [idioma, setIdioma] = useState("en");
@@ -25,14 +33,14 @@ function App() {
       nombre: "Cristian Paúl Páez García",
       profesion: "Junior Frontend Developer",
       presentacion:
-        "Desarrollo aplicaciones web modernas, interactivas y responsivas utilizando HTML, CSS, JavaScript y React. Busco una oportunidad para crecer profesionalmente y aportar al desarrollo de soluciones digitales.",
+        "Desarrollo aplicaciones web modernas, interactivas y responsivas con React, JavaScript, HTML y CSS. Trabajo como desarrollador freelance desde enero de 2026 y uso mi formación en diseño gráfico para crear interfaces claras y atractivas.",
       verProyectos: "Ver mis proyectos",
       contactarme: "Contactarme",
       linkedin: "Visitar LinkedIn",
       whatsapp: "Enviarme un mensaje",
       sobreMiTitulo: "Sobre mí",
       sobreMiTexto:
-        "Soy desarrollador frontend junior, formado en la Carrera de Desarrollo Frontend React de Coderhouse, donde obtuve reconocimiento Top 10. Me enfoco en construir interfaces modernas, crear componentes reutilizables y desarrollar aplicaciones con React y JavaScript. A través de mis proyectos personales y académicos, continúo fortaleciendo mis conocimientos y aplicando buenas prácticas de programación. Estoy buscando una oportunidad como Junior Frontend Developer para seguir aprendiendo, colaborar en equipo y contribuir a proyectos reales.",
+        "Soy desarrollador frontend junior, formado en la Carrera de Desarrollo Frontend React de Coderhouse, donde obtuve reconocimiento Top 10, y Tecnólogo en Diseño Gráfico. Desde enero de 2026 trabajo como desarrollador frontend freelance. Me enfoco en construir interfaces modernas, crear componentes reutilizables y desarrollar aplicaciones con React y JavaScript. A través de mis proyectos personales y académicos, continúo fortaleciendo mis conocimientos y aplicando buenas prácticas de programación. Busco nuevas oportunidades como Frontend o Junior Developer para seguir aprendiendo, colaborar en equipo y contribuir a proyectos reales.",
       habilidadesTitulo: "Mis habilidades",
       htmlTexto: "Estructura semántica de páginas web",
       cssTexto: "Estilos y diseño responsivo",
@@ -40,6 +48,28 @@ function App() {
       reactTexto: "Componentes e interfaces dinámicas",
       gitTexto: "Control de versiones y seguimiento de cambios",
       githubTextoHabilidad: "Repositorios y colaboración en proyectos",
+      reduxTexto: "Manejo de estado global con Redux Toolkit",
+      viteTexto: "Entorno de desarrollo rápido y builds optimizados",
+      axiosTexto: "Consumo de APIs REST",
+      rnTexto: "Bases de apps móviles con React Native",
+      photoshopTexto: "Retoque de imágenes y piezas gráficas",
+      illustratorTexto: "Ilustración vectorial, íconos y logotipos",
+      educacion: "Educación",
+      educacionTitulo: "Educación y certificados",
+      coderTitulo: "Carrera de Desarrollo Frontend React",
+      coderTexto: "Coderhouse · Mar. 2025 – Nov. 2025 · Reconocimiento Top 10",
+      disenoTitulo: "Tecnólogo en Diseño Gráfico",
+      disenoTexto: "Tecnológico Universitario Cordillera · 2015 – 2018",
+      certTitulo: "Certificados",
+      certTexto: "Coderhouse: React JS · JavaScript · Desarrollo Web (2025)",
+      udemyTitulo: "Cursos Udemy (2026)",
+      udemyCursos: [
+        "Programación en Java y Diseño Orientado a Objetos (OOD)",
+        "Spring Boot 3 y Spring Framework para principiantes",
+        "Test-Driven Development (TDD) y Clean Code con SOLID",
+      ],
+      inglesTitulo: "Idiomas",
+      inglesTexto: "Español nativo · Inglés B1 (en curso, CENDIA 2026)",
       proyectosTitulo: "Mis proyectos",
       personal: "Proyecto personal",
       academico: "Proyecto académico",
@@ -74,14 +104,14 @@ function App() {
       nombre: "Cristian Paúl Páez García",
       profesion: "Junior Frontend Developer",
       presentacion:
-        "I build modern, interactive, and responsive web applications using HTML, CSS, JavaScript, and React. I'm looking for an opportunity to grow professionally and contribute to digital solutions.",
+        "I build modern, interactive, and responsive web applications with React, JavaScript, HTML, and CSS. I have worked as a freelance developer since January 2026, and my graphic design background helps me create clear, attractive interfaces.",
       verProyectos: "View my projects",
       contactarme: "Contact me",
       linkedin: "Visit LinkedIn",
       whatsapp: "Send me a message",
       sobreMiTitulo: "About me",
       sobreMiTexto:
-        "I'm a junior frontend developer trained in Coderhouse's React Frontend Development Career, where I received a Top 10 distinction. I focus on building modern interfaces, creating reusable components, and developing applications with React and JavaScript. Through personal and academic projects, I continue strengthening my skills and applying programming best practices. I'm looking for a Junior Frontend Developer opportunity where I can keep learning, collaborate with a team, and contribute to real-world projects.",
+        "I'm a junior frontend developer trained in Coderhouse's React Frontend Development Career, where I received a Top 10 distinction, and I hold a Technologist degree in Graphic Design. Since January 2026 I have worked as a freelance frontend developer. I focus on building modern interfaces, creating reusable components, and developing applications with React and JavaScript. Through personal and academic projects, I continue strengthening my skills and applying programming best practices. I'm open to new Frontend or Junior Developer opportunities where I can keep learning, collaborate with a team, and contribute to real-world projects.",
       habilidadesTitulo: "My skills",
       htmlTexto: "Semantic web page structure",
       cssTexto: "Styling and responsive design",
@@ -89,6 +119,28 @@ function App() {
       reactTexto: "Components and dynamic interfaces",
       gitTexto: "Version control and change tracking",
       githubTextoHabilidad: "Repositories and project collaboration",
+      reduxTexto: "Global state management with Redux Toolkit",
+      viteTexto: "Fast dev environment and optimized builds",
+      axiosTexto: "Consuming REST APIs",
+      rnTexto: "Mobile app basics with React Native",
+      photoshopTexto: "Image editing and graphic assets",
+      illustratorTexto: "Vector illustration, icons and logos",
+      educacion: "Education",
+      educacionTitulo: "Education & certificates",
+      coderTitulo: "Frontend React Development Career",
+      coderTexto: "Coderhouse · Mar 2025 – Nov 2025 · Top 10 distinction",
+      disenoTitulo: "Technologist in Graphic Design",
+      disenoTexto: "Tecnológico Universitario Cordillera · 2015 – 2018",
+      certTitulo: "Certificates",
+      certTexto: "Coderhouse: React JS · JavaScript · Web Development (2025)",
+      udemyTitulo: "Udemy courses (2026)",
+      udemyCursos: [
+        "Java Programming and Object-Oriented Design (OOD)",
+        "Spring Boot 3 & Spring Framework for Beginners",
+        "Test-Driven Development (TDD) & Clean Code with SOLID",
+      ],
+      inglesTitulo: "Languages",
+      inglesTexto: "Spanish (native) · English B1 (in progress, CENDIA 2026)",
       proyectosTitulo: "My projects",
       personal: "Personal project",
       academico: "Academic project",
@@ -128,6 +180,7 @@ function App() {
           <a href="#sobre-mi">{t.sobreMi}</a>
           <a href="#habilidades">{t.habilidades}</a>
           <a href="#proyectos">{t.proyectos}</a>
+          <a href="#educacion">{t.educacion}</a>
           <a href="#contacto">{t.contacto}</a>
         </nav>
 
@@ -155,6 +208,14 @@ function App() {
       <main>
         <section className="hero" id="inicio">
           <div className="hero-texto">
+            <img
+              className="foto-perfil"
+              src="/foto-cristian.jpeg"
+              alt="Cristian Páez García"
+              width="140"
+              height="140"
+            />
+
             <p className="etiqueta">{t.saludo}</p>
 
             <h1>
@@ -221,7 +282,8 @@ function App() {
               </p>
               <p className="sangria">skills: [</p>
               <p className="sangria doble">"HTML", "CSS",</p>
-              <p className="sangria doble">"JavaScript", "React"</p>
+              <p className="sangria doble">"JavaScript", "React",</p>
+              <p className="sangria doble">"Redux Toolkit", "Vite"</p>
               <p className="sangria">],</p>
               <p className="sangria">
                 learning: <span className="codigo-azul">true</span>
@@ -237,8 +299,9 @@ function App() {
           <p className="texto-seccion">{t.sobreMiTexto}</p>
         </section>
 
+
         <section className="seccion" id="cv">
-          <p className="etiqueta">02 / Resume</p>
+          <p className="etiqueta">02 / {idioma === "es" ? "CV" : "Resume"}</p>
 
           <h2 className="titulo-seccion">
             {idioma === "es" ? "Descarga mi CV" : "Download my CV"}
@@ -253,7 +316,7 @@ function App() {
           <div className="hero-botones">
             <a
               className="boton principal"
-              href="/cv/cv-cristian-paez-es.pdf"
+              href="/cv/CV_Cristian_Paez_Frontend_Developer_ES_Foto.pdf"
               download
             >
               {idioma === "es"
@@ -263,7 +326,7 @@ function App() {
 
             <a
               className="boton secundario"
-              href="/cv/cristian-paez-resume-en.pdf"
+              href="/cv/CV_Cristian_Paez_Frontend_Developer_EN.pdf"
               download
             >
               {idioma === "es"
@@ -313,6 +376,42 @@ function App() {
               <FaGithub className="icono-habilidad github-icono" />
               <h3>GitHub</h3>
               <p>{t.githubTextoHabilidad}</p>
+            </div>
+
+            <div className="habilidad">
+              <SiRedux className="icono-habilidad redux" />
+              <h3>Redux Toolkit</h3>
+              <p>{t.reduxTexto}</p>
+            </div>
+
+            <div className="habilidad">
+              <SiVite className="icono-habilidad vite" />
+              <h3>Vite</h3>
+              <p>{t.viteTexto}</p>
+            </div>
+
+            <div className="habilidad">
+              <SiAxios className="icono-habilidad axios" />
+              <h3>Axios</h3>
+              <p>{t.axiosTexto}</p>
+            </div>
+
+            <div className="habilidad">
+              <TbBrandReactNative className="icono-habilidad react" />
+              <h3>React Native</h3>
+              <p>{t.rnTexto}</p>
+            </div>
+
+            <div className="habilidad">
+              <TbBrandAdobePhotoshop className="icono-habilidad photoshop" />
+              <h3>Photoshop</h3>
+              <p>{t.photoshopTexto}</p>
+            </div>
+
+            <div className="habilidad">
+              <TbBrandAdobeIllustrator className="icono-habilidad illustrator" />
+              <h3>Illustrator</h3>
+              <p>{t.illustratorTexto}</p>
             </div>
           </div>
         </section>
@@ -425,8 +524,49 @@ function App() {
           </div>
         </section>
 
+        <section className="seccion" id="educacion">
+          <p className="etiqueta">05 / {t.educacion}</p>
+          <h2 className="titulo-seccion">{t.educacionTitulo}</h2>
+
+          <div className="proyectos">
+            <article className="proyecto">
+              <FaGraduationCap className="icono-habilidad react" />
+              <h3>{t.coderTitulo}</h3>
+              <p>{t.coderTexto}</p>
+            </article>
+
+            <article className="proyecto">
+              <FaGraduationCap className="icono-habilidad vite" />
+              <h3>{t.disenoTitulo}</h3>
+              <p>{t.disenoTexto}</p>
+            </article>
+
+            <article className="proyecto">
+              <FaCertificate className="icono-habilidad javascript" />
+              <h3>{t.certTitulo}</h3>
+              <p>{t.certTexto}</p>
+            </article>
+
+            <article className="proyecto">
+              <FaCertificate className="icono-habilidad react" />
+              <h3>{t.udemyTitulo}</h3>
+              <ul className="lista-cursos">
+                {t.udemyCursos.map((curso) => (
+                  <li key={curso}>{curso}</li>
+                ))}
+              </ul>
+            </article>
+
+            <article className="proyecto">
+              <FaCertificate className="icono-habilidad photoshop" />
+              <h3>{t.inglesTitulo}</h3>
+              <p>{t.inglesTexto}</p>
+            </article>
+          </div>
+        </section>
+
         <section className="seccion github">
-          <p className="etiqueta">05 / GitHub</p>
+          <p className="etiqueta">06 / GitHub</p>
           <h2 className="titulo-seccion">{t.githubTitulo}</h2>
           <p className="texto-seccion">{t.githubTexto}</p>
 
@@ -441,7 +581,7 @@ function App() {
         </section>
 
         <section className="seccion" id="contacto">
-          <p className="etiqueta">06 / {t.contacto}</p>
+          <p className="etiqueta">07 / {t.contacto}</p>
           <h2 className="titulo-seccion">{t.contactoTitulo}</h2>
           <p className="texto-seccion">{t.contactoTexto}</p>
 
