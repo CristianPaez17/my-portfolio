@@ -237,7 +237,6 @@ function App() {
           <p className="texto-seccion">{t.sobreMiTexto}</p>
         </section>
 
-
         <section className="seccion" id="cv">
           <p className="etiqueta">02 / Resume</p>
 
@@ -472,7 +471,7 @@ function App() {
 
             <a
               className="enlace-proyecto"
-              href="https://www.linkedin.com/in/cristian-paez-garcia-a93a243a5/"
+              href="https://www.linkedin.com/in/cristian-páez-garcía-a93a243a5/"
               target="_blank"
               rel="noopener noreferrer"
             >
