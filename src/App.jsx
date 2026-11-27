@@ -177,7 +177,7 @@ function App() {
 
               <a
                 className="boton secundario"
-                href="https://www.linkedin.com/in/cristian-paez-garcia-a93a243a5/"
+                href="https://www.linkedin.com/in/cristian-páez-garcía-a93a243a5/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
